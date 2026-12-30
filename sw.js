@@ -1,7 +1,7 @@
 /* Speak Up: keeps a copy of the page on the device, so it opens without internet.
    Only this site's own files and its fonts are stored. Requests to the AI are never touched or stored.
    The build replaces __VERSION__, so phones and tablets pick up the new files after an update. */
-const CACHE = 'speak-up-f420d611be10', FONTS = 'speak-up-fonts';
+const CACHE = 'speak-up-717185463c29', FONTS = 'speak-up-fonts';
 const SHELL = ['./', './index.html', './manifest.webmanifest', './icons/icon-192.png', './icons/icon-512.png', './icons/apple-touch-icon.png'];
 const FONT_HOSTS = ['fonts.googleapis.com', 'fonts.gstatic.com'];
 
